@@ -1,3 +1,9 @@
 [submodule "Leetcode-Dsa"]
 	path = Leetcode-Dsa
 	url = https://github.com/naveenanv06/Leetcode-Dsa.git
+[submodule "Leetcode-medium_level"]
+	path = Leetcode-medium_level
+	url = https://github.com/naveenanv06/Leetcode-medium_level.git
+[submodule "Leetcode-array"]
+	path = Leetcode-array
+	url = https://github.com/naveenanv06/Leetcode-array.git
