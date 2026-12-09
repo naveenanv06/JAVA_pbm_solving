@@ -10,7 +10,6 @@ This repository brings together my solutions across different problem categories
 
 | Repository | Description |
 |---|---|
-| [JAVA_pbm_solving](https://github.com/naveenanv06/JAVA_pbm_solving) | Collection of Java programming problem solutions. |
 | [Leetcode-Dsa](https://github.com/naveenanv06/Leetcode-Dsa) | Solutions focused on Data Structures and Algorithms. |
 | [Leetcode-medium_level](https://github.com/naveenanv06/Leetcode-medium_level) | Solutions to medium-difficulty coding problems. |
 | [Leetcode-array](https://github.com/naveenanv06/Leetcode-array) | Solutions to array-based coding problems. |
