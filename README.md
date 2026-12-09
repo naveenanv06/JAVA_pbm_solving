@@ -18,9 +18,9 @@ This repository brings together my solutions across different problem categories
 ## Technical Skills Demonstrated
 
 - Programming Language: Java
-- Problem-Solving:** Algorithmic thinking and logical implementation.
-- Data Structures:** Array-based and other DSA problem-solving.
-- Algorithms:** Solutions to problems involving different algorithmic approaches.
+- Problem-Solving: Algorithmic thinking and logical implementation.
+- Data Structures: Array-based and other DSA problem-solving.
+- Algorithms: Solutions to problems involving different algorithmic approaches.
 - Development Tools: Git, GitHub, LeetCode.
 
 ## Problem-Solving Approach
